@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriLens - Quality Over Quantity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <main>
+        <section id="onboarding-screen" class="screen active">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to <span>NutriLens</span></h1>
+                <p class="hero-tagline">Your guide to choosing quality over quantity.</p>
+            </div>
+
+            <div class="choice-container">
+                 <button id="quick-scan-btn" class="btn-new">
+                  <div class="btn-new-content">
+                    <div class="btn-new-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                    </div>
+                    <p class="btn-new-title">Quick Scan</p>
+                    <p class="btn-new-desc">Fast, general health rating.</p>
+                  </div>
+                </button>
+
+                <button id="personalize-btn" class="btn-new">
+                    <div class="btn-new-content">
+                      <div class="btn-new-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                      </div>
+                      <p class="btn-new-title">Personalize</p>
+                      <p class="btn-new-desc">Tailor results to your goals.</p>
+                    </div>
+                  </button>
+            </div>
+        </section>
+
+        <section id="scanner-screen" class="screen">
+            <div class="scanner-header">
+                <button class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                <h2>Ready to Scan</h2>
+            </div>
+            <p>Upload a picture of the product's nutrition label.</p>
+            <div class="scanner-box">
+                <i class="fa-solid fa-image-polaroid"></i>
+                <label for="file-upload" class="custom-file-upload">
+                    <i class="fa fa-cloud-upload"></i> Choose Image
+                </label>
+                <input id="file-upload" type="file" accept="image/*"/>
+            </div>
+        </section>
+
+        <section id="results-screen" class="screen">
+            <div class="result-card">
+                <div class="result-header">
+                    <div id="score-circle" class="score-circle">
+                        <span id="score-value"></span>
+                    </div>
+                    <div class="product-info">
+                        <h2 id="product-name"></h2>
+                        <p id="product-category"></p>
+                    </div>
+                </div>
+
+                <div class="result-summary">
+                    <h3>Key Takeaways</h3>
+                    <div id="takeaway-tags" class="takeaway-tags">
+                        </div>
+                </div>
+                
+                <div class="result-details">
+                    <h3>Ingredient Analysis</h3>
+                    <p id="ingredients-list" class="ingredients"></p>
+                </div>
+                
+                <div class="healthier-swap">
+                    <h3><i class="fa-solid fa-repeat"></i> Healthier Swap</h3>
+                    <div class="swap-card">
+                        <p><strong id="swap-name"></strong> - <span id="swap-desc"></span></p>
+                    </div>
+                </div>
+                 <button class="scan-new-btn">Scan Another Item</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

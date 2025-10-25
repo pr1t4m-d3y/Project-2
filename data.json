@@ -1,0 +1,32 @@
+{
+  "cerelac_kids": {
+    "score": "32",
+    "score_color": "red",
+    "name": "Nestlé Cerelac",
+    "category": "Baby Food",
+    "takeaways": [
+      { "type": "red", "text": "High in Sugar" },
+      { "type": "orange", "text": "Ultra-Processed" }
+    ],
+    "ingredients_html": "Contains <b>Added Sugar</b>, <b>Maltodextrin</b>, and <b>Vegetable Oils</b>. <a href='#'>Learn more...</a>",
+    "swap": {
+      "name": "Homemade Ragi Porridge",
+      "description": "A whole-food, no-sugar-added alternative."
+    }
+  },
+  "real_fruit_juice": {
+    "score": "45",
+    "score_color": "orange",
+    "name": "Real Fruit Juice",
+    "category": "Packaged Beverage",
+    "takeaways": [
+      { "type": "red", "text": "High in Sugar" },
+      { "type": "orange", "text": "Lacks Fiber" }
+    ],
+    "ingredients_html": "Water, <b>Fruit Concentrate (10%)</b>, Sugar, Acidity Regulator. <a href='#'>Learn more...</a>",
+    "swap": {
+      "name": "A Whole Apple",
+      "description": "Provides natural fiber and nutrients without added sugar."
+    }
+  }
+}
